@@ -2,9 +2,8 @@
 
 [![tools](https://img.shields.io/badge/tools-653-blue)](https://minitool.io/) [![license](https://img.shields.io/badge/license-free-green)](https://minitool.io/) [![updated](https://img.shields.io/badge/updated-weekly-orange)](https://minitool.io/)
 
-> A curated catalog of **653 free online tools** — text utilities,
-> developer tools, and calculators. Tools run in your browser and your
-> input isn't uploaded. No signup required.
+> A curated catalog of **653 free online tools** on minitool.io — text utilities,
+> developer tools, and calculators, each with a short description and a direct link.
 
 🔗 **Site:** [https://minitool.io/](https://minitool.io/) · **Blog:** [https://minitool.io/blog/](https://minitool.io/blog/)
 
@@ -102,7 +101,7 @@
 | [NATO Alphabet Decoder](https://minitool.io/tools/nato-alphabet-decoder) | Decode NATO phonetic alphabet words back into plain text. |
 | [Number Extractor](https://minitool.io/tools/number-extractor) | Pull every number out of mixed text, with filters. |
 | [Number to Words](https://minitool.io/tools/number-to-words) | Convert any number into its English word representation. |
-| [One-Time Pad Cipher](https://minitool.io/tools/one-time-pad) | Encrypt and decrypt messages with a true one-time pad key. |
+| [One-Time Pad Cipher](https://minitool.io/tools/one-time-pad) | Encode and decode a one-time pad cipher. |
 | [Ordinal Number Converter](https://minitool.io/tools/ordinal-number-converter) | Turn numbers into ordinals: 1st, 2nd, 3rd or first, second. |
 | [Palindrome Checker](https://minitool.io/tools/palindrome-checker) | Check if text reads the same forwards and backwards. |
 | [Pangram Checker](https://minitool.io/tools/pangram-checker) | Check if a sentence contains every letter of the alphabet. |
@@ -154,7 +153,7 @@
 | [SRT to VTT Converter](https://minitool.io/tools/srt-to-vtt) | Convert SubRip (.srt) subtitles to WebVTT (.vtt) and back. |
 | [Strikethrough Text Generator](https://minitool.io/tools/strikethrough-text-generator) | Create strikethrough, slash or short-stroke Unicode text. |
 | [String Analyzer](https://minitool.io/tools/string-analyzer) | Analyze text with character, word and entropy stats. |
-| [Syllable Counter](https://minitool.io/tools/syllable-counter) | Count syllables in English text per word. |
+| [Syllable Counter](https://minitool.io/tools/syllable-counter) | Syllable counts per word, plus a sentence total. |
 | [Tabs to Spaces Converter](https://minitool.io/tools/tabs-to-spaces) | Convert code indentation between tabs and spaces. |
 | [Tap Code Cipher](https://minitool.io/tools/tap-code) | Encode and decode the classic 5x5 tap code cipher. |
 | [Template Filler](https://minitool.io/tools/template-filler) | Fill {{placeholder}} templates with your values. |
@@ -167,7 +166,7 @@
 | [Text Sort](https://minitool.io/tools/text-sort) | Sort lines alphabetically, by length, or in reverse order. |
 | [Text Splitter](https://minitool.io/tools/text-splitter) | Split text into chunks by size, separator, or pattern. |
 | [Text Summarizer](https://minitool.io/tools/text-summarizer) | Extractive summarizer that pulls out the key sentences. |
-| [Text to Array Converter](https://minitool.io/tools/text-to-array) | Turn a list of lines into a JSON, JS, Python or PHP array. |
+| [Text to Array](https://minitool.io/tools/text-to-array) | Turn lines into a JS, Python, or JSON array. |
 | [Text to Binary](https://minitool.io/tools/text-to-binary) | Convert text to binary code and back again instantly. |
 | [Text to Hex Converter](https://minitool.io/tools/text-hex-converter) | Convert text to hex bytes and decode hex back to text. |
 | [Text to Hexdump](https://minitool.io/tools/text-to-hexdump) | View text as a byte-level hexdump with offsets and ASCII. |
@@ -320,7 +319,7 @@
 | [Hash Generator](https://minitool.io/tools/hash-generator) | Hash text with SHA-256, SHA-1 and more, all locally. |
 | [Hash Identifier](https://minitool.io/tools/hash-identifier) | Identify MD5, SHA, bcrypt and other hashes by format. |
 | [Hashids Generator](https://minitool.io/tools/hashids-generator) | Encode numbers as short hashids and decode them back. |
-| [Hex Decimal Converter](https://minitool.io/tools/hex-decimal-converter) | Convert between hex, decimal, binary, and octal. |
+| [Hex Converter](https://minitool.io/tools/hex-decimal-converter) | Convert between hex, decimal, binary, and octal. |
 | [Hex Viewer](https://minitool.io/tools/hex-viewer) | Inspect files and text as hex dumps with ASCII details. |
 | [HKDF Generator](https://minitool.io/tools/hkdf-generator) | Derive keys with HKDF (RFC 5869) and SHA-1/256/384/512. |
 | [HMAC Generator](https://minitool.io/tools/hmac-generator) | Compute HMAC-SHA-1/256/512 codes with any secret key. |
@@ -453,7 +452,7 @@
 | [URL Parser](https://minitool.io/tools/url-parser) | Break down any URL into protocol, host, path and query. |
 | [User Agent Parser](https://minitool.io/tools/user-agent-parser) | Parse any user agent string into browser, OS and device. |
 | [UTM URL Builder](https://minitool.io/tools/utm-url-builder) | Build campaign tracking URLs with UTM parameters. |
-| [uuencode / uudecode](https://minitool.io/tools/uuencode-decoder) | Encode text to uuencode format or decode it back to text. |
+| [uuencode Decoder](https://minitool.io/tools/uuencode-decoder) | Encode or decode classic Unix uuencode. |
 | [UUID Generator](https://minitool.io/tools/uuid-generator) | Generate random UUIDs (v4) instantly, right in your browser. |
 | [WAV Analyzer](https://minitool.io/tools/wav-analyzer) | Inspect WAV files: format, chunks, duration, INFO tags. |
 | [WebSocket Tester](https://minitool.io/tools/websocket-tester) | Connect, send and inspect WebSocket messages live. |
@@ -506,7 +505,7 @@
 | [Calorie Calculator](https://minitool.io/tools/calorie-calculator) | Estimate daily calorie needs with Mifflin-St Jeor equation. |
 | [Cap Rate Calculator](https://minitool.io/tools/cap-rate-calculator) | Calculate real estate cap rate from NOI and property value. |
 | [Capacitor Code Calculator](https://minitool.io/tools/capacitor-code-calculator) | Read and write ceramic capacitor markings in seconds. |
-| [Car Lease Calculator](https://minitool.io/tools/car-lease-calculator) | Estimate a lease payment from residual and money factor. |
+| [Car Lease Calculator](https://minitool.io/tools/car-lease-calculator) | Monthly car lease payment from residual and money factor. |
 | [Carbon Footprint Calculator](https://minitool.io/tools/carbon-footprint-calculator) | Estimate your yearly CO2e from travel, home energy and diet. |
 | [Coffee Ratio Calculator](https://minitool.io/tools/coffee-ratio-calculator) | Convert coffee dose and ratio into water, bloom, yield. |
 | [Color Converter](https://minitool.io/tools/color-converter) | Convert colors between HEX, RGB and HSL formats. |
@@ -561,14 +560,14 @@
 | [Golf Handicap Calculator](https://minitool.io/tools/golf-handicap-calculator) | Handicap Index from your score history, plus course. |
 | [GPA Calculator](https://minitool.io/tools/gpa-calculator) | Calculate weighted GPA from course grades and credits. |
 | [Gravel Calculator](https://minitool.io/tools/gravel-calculator) | Estimate gravel or mulch volume in cubic yards and tons. |
-| [Half-Life Calculator](https://minitool.io/tools/half-life-calculator) | Solve half-life, remaining amount, or elapsed time. |
+| [Half Life Calculator](https://minitool.io/tools/half-life-calculator) | Solve half-life, remaining amount, or elapsed time. |
 | [Haversine Distance Calculator](https://minitool.io/tools/haversine-distance-calculator) | Great-circle distance and bearing between two coordinates. |
 | [Heart Rate Zone Calculator](https://minitool.io/tools/heart-rate-zone-calculator) | Calculate personalized heart rate training zones by age. |
 | [Heat Index Calculator](https://minitool.io/tools/heat-index-calculator) | Find how hot it really feels from temperature and humidity. |
 | [Hiking Time Calculator](https://minitool.io/tools/hiking-time-calculator) | Estimate hiking time with Naismith's rule. |
 | [House Affordability Calculator](https://minitool.io/tools/house-affordability-calculator) | Max home price from income, debts, and your DTI limits. |
+| [Ideal Body Weight Calculator](https://minitool.io/tools/ideal-weight-calculator) | Ideal body weight from Devine, Robinson, Miller, and Hamwi. |
 | [Ideal Gas Law Calculator](https://minitool.io/tools/ideal-gas-law-calculator) | Solve PV = nRT for pressure, volume, temperature or moles. |
-| [Ideal Weight Calculator](https://minitool.io/tools/ideal-weight-calculator) | Estimate ideal body weight with four medical formulas. |
 | [Inflation Calculator](https://minitool.io/tools/inflation-calculator) | Adjust any amount for inflation between two years. |
 | [ISO Week Number](https://minitool.io/tools/iso-week-number) | Convert dates to ISO 8601 week numbers and back. |
 | [IV Drip Rate Calculator](https://minitool.io/tools/iv-drip-rate-calculator) | Calculate IV drip rates in gtt/min and infusion times. |
@@ -576,11 +575,11 @@
 | [LED Resistor Calculator](https://minitool.io/tools/led-resistor-calculator) | Size the right series resistor for any LED circuit. |
 | [Linear Regression Calculator](https://minitool.io/tools/linear-regression-calculator) | Fit a least-squares line and get slope, intercept, and r. |
 | [Loan Calculator](https://minitool.io/tools/loan-calculator) | Calculate monthly payments and total interest for any loan. |
-| [Lottery Odds Calculator](https://minitool.io/tools/lottery-odds-calculator) | Exact odds for any lottery pool, draw and bonus format. |
+| [Lottery Odds Calculator](https://minitool.io/tools/lottery-odds-calculator) | Exact 1-in lottery odds, including Powerball. |
 | [Macro Calculator](https://minitool.io/tools/macro-calculator) | Convert daily calories into protein, carb, and fat grams. |
 | [Markup Calculator](https://minitool.io/tools/markup-calculator) | Get price, cost, profit and margin from any two values. |
 | [Matrix Calculator](https://minitool.io/tools/matrix-calculator) | Determinant, inverse, transpose, add and multiply 2x2/3x3. |
-| [Mean Arterial Pressure Calculator](https://minitool.io/tools/mean-arterial-pressure-calculator) | Compute MAP and pulse pressure from blood pressure readings. |
+| [Mean Arterial Pressure Calculator](https://minitool.io/tools/mean-arterial-pressure-calculator) | MAP from systolic and diastolic: 120/80 is 93.3. |
 | [Meeting Cost Calculator](https://minitool.io/tools/meeting-cost-calculator) | See what a meeting really costs, planned or live. |
 | [Military Time Converter](https://minitool.io/tools/military-time-converter) | Convert between 12-hour and 24-hour military time. |
 | [Modular Arithmetic Calculator](https://minitool.io/tools/modular-arithmetic-calculator) | Add, subtract, multiply, exponentiate, and invert mod n. |
