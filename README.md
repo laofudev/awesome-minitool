@@ -2,8 +2,9 @@
 
 [![tools](https://img.shields.io/badge/tools-653-blue)](https://minitool.io/) [![license](https://img.shields.io/badge/license-free-green)](https://minitool.io/) [![updated](https://img.shields.io/badge/updated-weekly-orange)](https://minitool.io/)
 
-> A curated catalog of **653 free online tools** on minitool.io — text utilities,
-> developer tools, and calculators, each with a short description and a direct link.
+> A curated catalog of **653 free online tools** — text utilities,
+> developer tools, and calculators. Tools run in your browser and your
+> input isn't uploaded. No signup required.
 
 🔗 **Site:** [https://minitool.io/](https://minitool.io/) · **Blog:** [https://minitool.io/blog/](https://minitool.io/blog/)
 
@@ -483,7 +484,7 @@
 | [Average Calculator](https://minitool.io/tools/average-calculator) | Calculate mean, median, mode and more from a number list. |
 | [AWG to mm² Converter](https://minitool.io/tools/awg-to-mm2) | Convert American Wire Gauge to mm² with ampacity data. |
 | [BAC Calculator](https://minitool.io/tools/bac-calculator) | Estimate blood alcohol content with the Widmark formula. |
-| [Bandwidth Calculator](https://minitool.io/tools/bandwidth-calculator) | How long does a file transfer take at a given bandwidth? |
+| [Bandwidth Calculator](https://minitool.io/tools/bandwidth-calculator) | Transfer time from file size and bandwidth. |
 | [Barbell Plate Calculator](https://minitool.io/tools/barbell-plate-calculator) | Find the exact plates to load for any barbell weight. |
 | [Battery Life Calculator](https://minitool.io/tools/battery-life-calculator) | Estimate battery runtime from capacity and draw. |
 | [Bayes Theorem Calculator](https://minitool.io/tools/bayes-theorem-calculator) | Find the posterior with Bayes or a medical test 2x2 table. |
@@ -499,7 +500,7 @@
 | [BPM to Delay Time Calculator](https://minitool.io/tools/bpm-delay-calculator) | Convert BPM to delay times in ms: straight, dotted, triplet. |
 | [Bread Hydration Calculator](https://minitool.io/tools/bread-hydration-calculator) | Scale bread recipes with baker's percentages and hydration. |
 | [Break-Even Calculator](https://minitool.io/tools/break-even-calculator) | Find your break-even point in units and revenue. |
-| [BTU Calculator](https://minitool.io/tools/btu-calculator) | Estimate the BTU cooling capacity a room needs. |
+| [BTU Calculator](https://minitool.io/tools/btu-calculator) | Cooling BTU for a room from size and factors. |
 | [Budget Calculator](https://minitool.io/tools/budget-calculator) | Split income into needs, wants and savings with 50/30/20. |
 | [CAGR Calculator](https://minitool.io/tools/cagr-calculator) | Compute CAGR and a year-by-year growth projection table. |
 | [Calorie Calculator](https://minitool.io/tools/calorie-calculator) | Estimate daily calorie needs with Mifflin-St Jeor equation. |
@@ -580,7 +581,7 @@
 | [Markup Calculator](https://minitool.io/tools/markup-calculator) | Get price, cost, profit and margin from any two values. |
 | [Matrix Calculator](https://minitool.io/tools/matrix-calculator) | Determinant, inverse, transpose, add and multiply 2x2/3x3. |
 | [Mean Arterial Pressure Calculator](https://minitool.io/tools/mean-arterial-pressure-calculator) | MAP from systolic and diastolic: 120/80 is 93.3. |
-| [Meeting Cost Calculator](https://minitool.io/tools/meeting-cost-calculator) | See what a meeting really costs, planned or live. |
+| [Meeting Cost Calculator](https://minitool.io/tools/meeting-cost-calculator) | Attendees × hourly rate × time, plus a live timer. |
 | [Military Time Converter](https://minitool.io/tools/military-time-converter) | Convert between 12-hour and 24-hour military time. |
 | [Modular Arithmetic Calculator](https://minitool.io/tools/modular-arithmetic-calculator) | Add, subtract, multiply, exponentiate, and invert mod n. |
 | [Molarity Calculator](https://minitool.io/tools/molarity-calculator) | Calculate molarity, or the solute mass for a target. |
